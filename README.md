@@ -77,4 +77,5 @@ Issues and pull requests are welcome. Please open an issue first to discuss any 
 
 ## License
 
-This project does not yet include a license file. See [PROJECT_REVIEW.md](PROJECT_REVIEW.md) for a recommendation on choosing and adding one (e.g. MIT) before making the repository public.
+Released under the [MIT License](LICENSE). Copyright (c) 2026 Oleh Datsyk.
+
